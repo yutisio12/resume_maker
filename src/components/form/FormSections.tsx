@@ -104,7 +104,7 @@ export default function FormSections() {
     <div className='space-y-4'>
       <Card>
         <CardHeader className='flex flex-row items-center justify-between'>
-          <CardTitle>Kelola Section</CardTitle>
+          <CardTitle>Kelola Bagian</CardTitle>
           <div className='flex flex-wrap gap-1'>
             {sectionTypes.map((st) => (
               <Button key={st.type} size='sm' variant='outline' onClick={() => addSection(st.type, st.title)}>
