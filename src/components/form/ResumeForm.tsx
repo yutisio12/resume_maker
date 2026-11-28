@@ -26,7 +26,7 @@ export default function ResumeForm() {
       <ResumeSettings />
 
       <Card>
-        <CardHeader><CardTitle>Informasi Pribadi</CardTitle></CardHeader>
+        <CardHeader><CardTitle>Informasi Personal</CardTitle></CardHeader>
         <CardContent className='space-y-3'>
           <div><Label>Nama Lengkap</Label><Input aria-label='Nama Lengkap' value={doc.personalInfo.fullName} onChange={(e) => updatePersonal('fullName', e.target.value)} /></div>
           <div><Label>Headline/Jabatan</Label><Input aria-label='Headline/Jabatan' value={doc.personalInfo.headline} onChange={(e) => updatePersonal('headline', e.target.value)} /></div>
