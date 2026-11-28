@@ -3,17 +3,6 @@
 @tailwind utilities;
 @import '../styles/monokai.css';
 
-:root {
-  --background: 40 11% 12%;
-  --foreground: 60 30% 96%;
-}
-
-body {
-  color: hsl(var(--foreground));
-  background: hsl(var(--background));
-  font-family: 'Consolas', 'Menlo', 'Monaco', monospace;
-}
-
 @layer utilities {
   .text-balance {
     text-wrap: balance;
