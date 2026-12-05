@@ -6,7 +6,7 @@ import { Toaster } from "@/components/ui/sonner";
 
 export const metadata: Metadata = {
   title: "Resume Maker",
-  description: "Buat CV profesional 100% client-side",
+  description: "Buat CV profesional 100% aman!",
 };
 
 export default function RootLayout({
